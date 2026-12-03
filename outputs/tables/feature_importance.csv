@@ -1,0 +1,8 @@
+feature,importance
+lag1,0.411
+hour,0.1859
+is_weekend,0.115
+roll24,0.0861
+dow,0.0752
+lag24,0.0665
+month,0.0604

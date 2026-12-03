@@ -1,0 +1,5 @@
+circuit,mean_kw,share_pct
+kitchen (sub 1),0.06685925087346047,6.1
+laundry (sub 2),0.07941365916499131,7.3
+heating/AC (sub 3),0.38713368336814163,35.4
+unmetered remainder,0.5589641442039309,51.2

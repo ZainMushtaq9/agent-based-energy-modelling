@@ -1,0 +1,5 @@
+model,r2,rmse,mae
+xgboost,0.4137,0.6395,0.4355
+linear_regression,0.3457,0.6756,0.4798
+persistence_lag1,0.0916,0.796,0.5134
+mean_baseline,-0.0126,0.8405,0.683

@@ -1,0 +1,9 @@
+column,unique_values
+datetime,51882
+global_active_power,2687
+global_reactive_power,358
+voltage,2117
+global_intensity,174
+sub_metering_1,70
+sub_metering_2,73
+sub_metering_3,32

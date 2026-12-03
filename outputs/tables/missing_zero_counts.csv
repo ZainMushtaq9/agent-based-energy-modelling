@@ -1,0 +1,9 @@
+column,missing,pct
+datetime,0,0.0
+global_active_power,649,1.25
+global_reactive_power,649,1.25
+voltage,649,1.25
+global_intensity,649,1.25
+sub_metering_1,649,1.25
+sub_metering_2,649,1.25
+sub_metering_3,649,1.25

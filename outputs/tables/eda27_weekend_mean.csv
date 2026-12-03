@@ -1,0 +1,3 @@
+is_weekend,mean,median,count,day_type
+0,1.0365567313185169,0.558,36761,weekday
+1,1.2341464897733554,0.73,14472,weekend
