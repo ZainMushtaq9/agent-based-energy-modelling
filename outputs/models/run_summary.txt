@@ -1,0 +1,11 @@
+dataset: household power subsample, 51882 readings, Dec 2006 - Nov 2010
+ABM: 200 household agents, 30 days hourly, morning peak 07:00, evening peak 19:00
+ABM profile correlation (normalised): 0.6648, MAPE: 34.40 percent
+ABM per-household mean load: 0.832 kW vs real mean 1.095 kW
+ML: hourly series, 34134 rows, chronological split 80/20 -> train 27307, test 6827
+XGBoost test R2: 0.4137, RMSE: 0.6395, MAE: 0.4355
+linear regression test R2: 0.3457, RMSE: 0.6756, MAE: 0.4798
+persistence (lag1) test R2: 0.0916, RMSE: 0.7960, MAE: 0.5134
+mean baseline test R2: -0.0126, RMSE: 0.8405, MAE: 0.6830
+TimeSeriesSplit CV mean R2 (XGBoost, train set): 0.4451
+top feature: lag1 (0.4110)
